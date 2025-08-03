@@ -1,93 +1,84 @@
+<!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;1,400&display=swap"
-      rel="stylesheet"
-    />
+    <meta charset="utf-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" >
+    <title>Dynamic Task Board</title>
+    <script src="script.js" defer></script>
 
-    <link rel="stylesheet" href="./styles.css" />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="./assets/favicon.svg"
-    />
-    <script defer src="./scripts.js"></script>
-    <title>Kanban Task Management</title>
+    <meta name="description" content="" >
+    <meta name="viewport" content="width=device-width, initial-scale=1" >
+    <link rel="stylesheet" href="styles.css">
   </head>
 
   <body>
-    <!-- Navigation Sidebar: Contains the logo, navigation links for boards, and theme toggle. -->
-    <nav class="side-bar" id="side-bar-div">
+    <!-- Sidebar navigation-->
+     <nav class="side-bar" id="side-bar-div">
       <div id="side-logo-div">
         <img id="logo" src="./assets/logo-light.svg" alt="logo-light" />
       </div>
 
       <div class="boards-nav-links-div" id="boards-nav-links-div">
+        
+        <!-- Sidebar heading and board button -->
+
         <h4 id="headline-sidepanel">ALL BOARDS (1)</h4>
         <button class="board-btn">Launch Career</button>
       </div>
     </nav>
-
-    <!-- Main Layout: Header with board title, add task button, and main content area for task columns. -->
+     <!-- Main Layout: Header with board title, add task button, and main content area for task columns. -->
     <div id="layout">
       <header id="header" class="sticky-header">
         <div class="header-name-div">
-          <img
-            src="./assets/favicon.svg"
-            alt="logo-mobile"
-            class="logo-mobile"
-          />
-          <h2 class="header-board-name" id="header-board-name">
+          <h3 class="header-board-name" id="header-board-name">
             Launch Career
-          </h2>
+            </h3>
+        <img src="/assets/logo-light.svg" alt="logo-light" class="header-logo-light">
         </div>
       </header>
 
-      <div class="container">
-        <main class="card-column-main">
-          <!-- Task Columns: Display tasks grouped by status (TODO, DOING, DONE). -->
-          <div class="column-div" data-status="todo">
-            <div id="todo-head-div" class="column-head-div">
-              <span class="dot" id="todo-dot"></span>
-              <h4 id="toDoText" class="columnHeader">TODO (4)</h4>
-            </div>
-            <!-- Tasks container for TODO -->
-            <div class="tasks-container">
-              <div class="task-div">Launch Epic Career 🚀</div>
-              <div class="task-div">Conquer React⚛️</div>
-              <div class="task-div">Understand Databases⚙️</div>
-              <div class="task-div">Crush Frameworks🖼️</div>
-            </div>
-          </div>
-          <!-- DOING Column -->
-          <div class="column-div" data-status="doing">
-            <div id="doing-head-div" class="column-head-div">
-              <span class="dot" id="doing-dot"></span>
-              <h4 id="doingText" class="columnHeader">DOING (2)</h4>
-            </div>
-            <!-- Tasks container for DOING -->
-            <div class="tasks-container">
-              <div class="task-div">Master JavaScript 💛</div>
-              <div class="task-div">Never Give Up 🏆</div>
-            </div>
-          </div>
-          <!-- DONE Column -->
-          <div class="column-div" data-status="done">
-            <div id="done-head-div" class="column-head-div">
-              <span class="dot" id="done-dot"></span>
-              <h4 id="doneText" class="columnHeader">DONE (2)</h4>
-            </div>
-            <!-- Tasks container for DONE -->
-            <div class="tasks-container">
-              <div class="task-div">Explore ES6 Features 🚀</div>
-              <div class="task-div">Have fun 🥳</div>
-            </div>
-          </div>
-        </main>
+<!--Task board with columns-->
+ <div id="task-board">
+      <div class="column" id="todo-column-container">
+        <h4>TODO (2)</h4>
+        <div id="todo-column" class="task-list"></div>
+      </div>
+      <div class="column" id="doing-column-container">
+        <h4>DOING (2)</h4>
+        <div id="doing-column" class="task-list"></div>
+      </div>
+      <div class="column" id="done-column-container">
+        <h4>DONE (2)</h4>
+        <div id="done-column" class="task-list"></div>
       </div>
     </div>
+    <!-- Modal for viewing/editing a task -->
+    <div id="task-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-button">&times;</span>
+        <h3>Task</h3>
+        <div>
+          <label for="modal-title" class="modal-label"> Title</label>
+        </div>
+        <input type="text" id="modal-title" />
+        <div>
+          <label for="modal-description" class="modal-label">Description</label>
+        </div>
+        <textarea id="modal-description"></textarea>
+        <!-- Dropdown: Task Status -->
+        <div>
+         <label for="modal-status" class="modal-label">Status</label>
+         </div>
+         
+            <select id="modal-status" class="drop-down">
+                <option value="todo">todo</option>
+                <option value="doing">doing</option>
+                <option value="done">done</option>
+            </select>  
+        </div>
+      
+        </div>
+         <!-- Modal background overlay -->
+    <div class="modal-backdrop"></div>
   </body>
 </html>
