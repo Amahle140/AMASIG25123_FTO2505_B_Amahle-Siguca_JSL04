@@ -1,40 +1,91 @@
-# JSL04 Project Brief: Dynamic Task Display & Modal View
+# JSL04 Project : Dynamic Task Display & Modal View
 
-## Overview
+🧩 Kanban Task Manager (HTML • CSS • JavaScript)
+This project is a simple, functional Kanban board designed to help organize tasks into three stages:
+To Do, Doing, and Done.
 
-In this project, you will dynamically display tasks from the **given initial data** on the DOM using JavaScript. Tasks should be placed into the correct **Kanban board columns** based on their status, and clicking a task should open a **modal** where users can view and modify task details. The project emphasizes **DOM manipulation, event handling, modular JavaScript structure, and responsive UI implementation.**
+It also includes a modal popup form that lets users add new tasks interactively using JavaScript — a great beginner project for learning DOM manipulation and layout styling.
 
-## Before You Begin
+**🎯 Project Objectives**
+Build a responsive Kanban-style layout using HTML and CSS
 
-**Check the project user stories in your student dashboard and the updated Figma Design** before you start building.
+Use JavaScript to handle modal pop-up logic
 
-## Figma Design Link
+Dynamically create and display tasks on the board
 
-Check the updated Figma Design: [Figma Link](https://www.figma.com/design/y7bFCUYL5ZHfPeojACBXg2/Challenges-%7C-JSL?node-id=0-1&p=f&t=Ki0CZk0RAjrk9Fhs-0)
+Practice beginner-level web interactivity and UI design
 
-## Key Objectives
+**🔍 Features**
+✅ Three clear task columns:
+      - TODO: Tasks that need to be started
+      - DOING: Tasks in progress
+      - DONE: Completed tasks
 
-### Dynamic Task Display & Interaction
+🪄 Modal Popup:
+      - Triggered by the + Add Task button
+      - Allows users to enter a task name
+      - Automatically adds task to the To Do column
 
-- Dynamically generate **task elements** from the given initial data and insert them into the DOM.
-- Ensure tasks are placed in the **correct columns** ("To Do", "In Progress", "Done") based on their status.
-- Clicking a task should **open a modal** displaying its details.
-- The modal should include:
-  - **Editable input fields** for the task title and description.
-  - **A select dropdown** showing the current status with other status options available.
-  - **A close button** that allows users to exit the modal easily.
+📱 Fully responsive layout for mobile and desktop
+desktop
 
-### Design & Responsiveness
+🎨 Simple and clean UI using only vanilla CSS — no frameworks
 
-- Ensure the **modal matches the Figma design**, including a **backdrop effect** for focus.
-- Implement a **fully responsive modal** that works on both desktop and mobile devices.
+**📁 File Structure**
+bash
+Copy
+Edit
+kanban-board-project/
+├── index.html       # Main HTML structure
+├── style.css        # All styling and layout
+├── scripts.js       # Handles modal and task logic
+└── README.md        # Project documentation
 
-### Code Structure & Maintainability
 
-- Structure JavaScript using **modular, single-responsibility functions**.
-- Use **descriptive and meaningful variable and function names** for clarity.
-- Add **JSDoc comments** to major functions, describing their purpose, parameters, and return values for better documentation.
+**🧪 How to Run It**
+**Download or clone the repo**
 
-## Expected Outcome
+Open the index.html file in your browser
 
-A fully functional **dynamic task board** where tasks appear under the correct columns, and users can **open a modal to view/edit** task details. The project will follow **clean, well-documented, and maintainable code practices**, ensuring a professional and scalable implementation.
+Click the + Add Task button to launch the modal
+
+Enter a task and click Add Task
+
+The task will appear in the To Do column
+
+**🛠️ Tech Stack**
+- HTML5 – Structure of the layout
+
+- CSS3 – Custom styling using Flexbox
+
+- JavaScript  – Modal functionality and task generation
+
+**🧠 What I Learned**
+How to structure a flex-based responsive layout
+
+How to create a modal using HTML/CSS/JS from scratch
+
+How to interact with the DOM (adding/removing elements dynamically)
+
+Basic event handling and UI logic in JavaScript
+
+**💡 Possible Improvements**
+
+🔃 Drag-and-drop functionality between columns
+
+
+🌒 Add a dark mode toggle
+
+✏️ Add edit/delete buttons for each task
+
+✅ Animate modal open/close transitions
+
+🙋🏽‍♀️ Who Made This?
+This project was built as a beginner-level learning exercise to understand front-end fundamentals.
+The focus was on mastering layout, DOM manipulation, and writing clean, maintainable code.
+
+
+markdown
+Copy
+Edit
+🔗 [Live Demo Here](https://github.com/Amahle140) 
